@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SwaRaksha</string>
+    <string name="monitoring_active">Monitoring Active</string>
+    <string name="monitoring_inactive">Monitoring Inactive</string>
+    <string name="start_monitoring">Start Monitoring</string>
+    <string name="stop_monitoring">Stop Monitoring</string>
+    <string name="manage_contacts">Manage Contacts</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="remove">Remove</string>
+    <string name="phone_number_hint">Phone number (e.g. +91XXXXXXXXXX)</string>
+    <string name="privacy_note">🔒 All audio processing happens on-device. No data leaves your phone.</string>
+    <string name="notification_channel_name">Safety Monitoring</string>
+    <string name="notification_monitoring_active">SwaRaksha is actively monitoring your safety</string>
+    <string name="alert_sent">🚨 Emergency alert sent!</string>
+    <string name="no_contacts_warning">Please add at least one emergency contact first.</string>
+    <string name="permissions_required">All permissions are required for SwaRaksha to protect you.</string>
+</resources>

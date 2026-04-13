@@ -1,0 +1,12 @@
+.gradle/
+gradle-8.1/
+*.zip
+*.apk
+build/
+local.properties
+.gradle-*.gradle/
+gradle-8.1/
+*.zip
+*.apk
+build/
+local.properties
